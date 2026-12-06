@@ -8,5 +8,15 @@
    "date": "2026-12-06T00:08:27.122Z"
   }
  ],
- "books": []
+ "books": [
+  {
+   "id": "bkmxbktpoz5xt",
+   "title": "القانون المدني",
+   "type": "pdf",
+   "url": "https://raw.githubusercontent.com/man444795-source/mohameen-masr/main/files/bkmxbktpoz5xt.pdf",
+   "date": "2026-12-06T08:25:42.084Z",
+   "cat": "القانون المدني",
+   "desc": ""
+  }
+ ]
 }
