@@ -7,14 +7,16 @@
    "url": "https://raw.githubusercontent.com/man444795-source/mohameen-masr/main/files/mxbmtuth7460.jpg",
    "date": "2026-12-06T09:21:50.239Z",
    "cat": "عام",
-   "desc": ""
+   "desc": "",
+   "pin": 1
   },
   {
    "id": "mxb32ae14979",
    "title": "العدل",
    "type": "image",
    "url": "https://raw.githubusercontent.com/man444795-source/mohameen-masr/main/files/mxb32ae14979.jpg",
-   "date": "2026-12-06T00:08:27.122Z"
+   "date": "2026-12-06T00:08:27.122Z",
+   "pin": 0
   }
  ],
  "books": [
