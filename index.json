@@ -170,6 +170,15 @@
  ],
  "books": [
   {
+   "id": "bkmye2jf281au",
+   "title": "القانون الجنائي المصري",
+   "type": "pdf",
+   "url": "https://raw.githubusercontent.com/man444795-source/mohameen-masr/main/files/bkmye2jf281au.pdf",
+   "date": "2027-01-02T06:56:48.789Z",
+   "cat": "المحاماة الجنائية",
+   "desc": ""
+  },
+  {
    "id": "bkmxbktpoz5xt",
    "title": "القانون المدني",
    "type": "pdf",
